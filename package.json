@@ -1,0 +1,12 @@
+{
+  "name": "approval-scan",
+  "version": "0.1.0",
+  "description": "Read-only ERC-20 and ERC-721 wallet approval scanner for EVM chains",
+  "type": "module",
+  "bin": { "approval-scan": "cli.js" },
+  "files": ["cli.js", "chains.js", "providers.js", "scan.js", "drainers.json"],
+  "scripts": { "test": "node --test", "start": "node cli.js" },
+  "engines": { "node": ">=22" },
+  "repository": "github:piolpro/approval-scan",
+  "license": "MIT"
+}

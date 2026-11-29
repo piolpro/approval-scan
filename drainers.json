@@ -1,0 +1,32 @@
+[
+  {
+    "chainId": 1,
+    "spender": "0x000056c346441ef8065e56b0cddd43fdec100000",
+    "label": "Inferno Drainer Phishing Contract",
+    "source": "https://etherscan.io/address/0x000056c346441ef8065e56b0cddd43fdec100000"
+  },
+  {
+    "chainId": 1,
+    "spender": "0x0000daf60a1becf1bd617c584dea964455890000",
+    "label": "Inferno Drainer Phishing Contract 2",
+    "source": "https://etherscan.io/address/0x0000daf60a1becf1bd617c584dea964455890000"
+  },
+  {
+    "chainId": 1,
+    "spender": "0x0000b1b75c992d26ed5c64d8fa3461de10320000",
+    "label": "Inferno Drainer Phishing Contract 10",
+    "source": "https://etherscan.io/address/0x0000b1b75c992d26ed5c64d8fa3461de10320000"
+  },
+  {
+    "chainId": 1,
+    "spender": "0x8413c544095f7e69d4ad3bfcf4b77deedda0cc39",
+    "label": "inferno-drainer-1.eth",
+    "source": "https://etherscan.io/address/0x8413c544095f7e69d4ad3bfcf4b77deedda0cc39"
+  },
+  {
+    "chainId": 10,
+    "spender": "0x0000db5c8b030ae20308ac975898e09741e70000",
+    "label": "Inferno Drainer",
+    "source": "https://optimistic.etherscan.io/address/0x0000db5c8b030ae20308ac975898e09741e70000"
+  }
+]
