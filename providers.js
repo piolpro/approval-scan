@@ -236,7 +236,7 @@ export async function sourcify(http, chainId, spender) {
     const { status, data } = await http('Sourcify', `https://sourcify.dev/server/v2/contract/${chainId}/${spender}`, { allow404: true });
     if (String(data?.chainId) !== String(chainId) || data?.address?.toLowerCase() !== spender) return 'unknown';
     if (status === 404 && data?.match === null) return 'not-found';
-    if (['match', 'exact_match'].includes(data?.runtimeMatch)) return 'verified';
+    if (status === 200 && ['match', 'exact_match'].includes(data?.runtimeMatch)) return 'verified';
     if (data?.runtimeMatch === null && status === 200) return 'not-found';
     return 'unknown';
   } catch {

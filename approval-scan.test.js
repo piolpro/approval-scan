@@ -117,6 +117,7 @@ test('no-code and delegated spenders do not have verified source', async () => {
 test('Sourcify failures and mismatched responses are not unverification claims', async () => {
   const lookup = (status, data) => sourcify(async () => ({ status, data }), 1, spender);
   assert.equal(await lookup(404, { error: 'unknown route' }), 'unknown');
+  assert.equal(await lookup(404, { chainId: '1', address: spender, runtimeMatch: 'exact_match' }), 'unknown');
   assert.equal(await lookup(200, { chainId: '1', address: spender, runtimeMatch: 'exact_match' }), 'verified');
   assert.equal(await lookup(200, { chainId: '1', address: spender, runtimeMatch: null }), 'not-found');
   assert.equal(await lookup(200, { chainId: '1', address: other, runtimeMatch: 'exact_match' }), 'unknown');
